@@ -1,0 +1,6 @@
+fastapi==0.170.3
+pydantic==2.14.4
+scikit-learn==1.10.0
+pytest==9.2.0
+# Install this project so that `import matcher` works.
+-e .
